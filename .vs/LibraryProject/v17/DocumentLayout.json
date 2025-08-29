@@ -1,0 +1,951 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Victus\\source\\repos\\BookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\role\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\role\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\order\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\order\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\category\\getbyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\category\\getbyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\category\\getalldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\category\\getalldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\bookcategory\\getbyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\bookcategory\\getbyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\bookcategory\\getalldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\bookcategory\\getalldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\book\\_bookspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\book\\_bookspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\admin\\editbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\admin\\editbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\admin\\addbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\admin\\addbook.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\admin\\addauthor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\admin\\addauthor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\author\\getbyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\author\\getbyid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\author\\getalldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\author\\getalldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\filters\\logactionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\filters\\logactionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\filters\\customexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\filters\\customexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\dtos\\bookdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\dtos\\bookdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\dtos\\authordtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\dtos\\authordtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\apis\\v1\\booksapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\apis\\v1\\booksapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\apis\\v1\\authorsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\apis\\v1\\authorsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\bookcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\bookcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Migrations\\20250829204728_g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibiraryProject\\Migrations\\20250829204728_g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\validation\\nodigitstartattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\validation\\nodigitstartattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\viewmodels\\account\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\viewmodels\\account\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\viewmodels\\account\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\viewmodels\\account\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|c:\\users\\victus\\source\\repos\\bookstore\\libiraryproject\\libiraryproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B37BBB01-2E8C-4D4E-8E7E-797C5EB730AD}|LibiraryProject\\LibiraryProject.csproj|solutionrelative:libiraryproject\\libiraryproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__ProjectModels/Library1/True/SqlTable/dbo.Books.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 29,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Program.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Program.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Program.cs",
+              "RelativeToolTip": "LibiraryProject\\Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T21:27:53.494Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\LibraryContext.cs",
+              "RelativeToolTip": "LibiraryProject\\LibraryContext.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAADwv0EAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:07:50.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IGenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\IGenericRepo.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\IGenericRepo.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\IGenericRepo.cs",
+              "RelativeToolTip": "LibiraryProject\\IGenericRepo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:07:46.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\GenericRepo.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\GenericRepo.cs",
+              "RelativeToolTip": "LibiraryProject\\GenericRepo.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAqwC8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:07:21.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Role\\Create.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Role\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Role\\Create.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Role\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:07:17.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Order\\MyOrders.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Order\\MyOrders.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Order\\MyOrders.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Order\\MyOrders.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:07:05.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Home\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:06:57.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:06:54.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:06:18.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Checkout\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Checkout\\Confirmation.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:06:02.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetById.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Category\\GetById.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Category\\GetById.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Category\\GetById.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Category\\GetById.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:05:57.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetAllData.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Category\\GetAllData.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Category\\GetAllData.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Category\\GetAllData.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Category\\GetAllData.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:05:53.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAANUCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:05:08.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetById.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\BookCategory\\GetById.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\BookCategory\\GetById.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\BookCategory\\GetById.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\BookCategory\\GetById.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:05:03.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetAllData.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\BookCategory\\GetAllData.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\BookCategory\\GetAllData.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\BookCategory\\GetAllData.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\BookCategory\\GetAllData.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:05:00.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:04:24.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_BooksPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Book\\_BooksPartial.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Book\\_BooksPartial.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Book\\_BooksPartial.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Book\\_BooksPartial.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:03:44.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditBook.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Admin\\EditBook.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Admin\\EditBook.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Admin\\EditBook.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Admin\\EditBook.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:03:36.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddBook.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Admin\\AddBook.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Admin\\AddBook.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Admin\\AddBook.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Admin\\AddBook.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAC8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:03:22.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddAuthor.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Admin\\AddAuthor.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Admin\\AddAuthor.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Admin\\AddAuthor.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Admin\\AddAuthor.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAABwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:03:09.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetById.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Author\\GetById.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Author\\GetById.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Author\\GetById.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Author\\GetById.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:03:04.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:02:53.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "LibiraryProject\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:02:33.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Order.cs",
+              "RelativeToolTip": "LibiraryProject\\Models\\Order.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:02:23.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\CartItem.cs",
+              "RelativeToolTip": "LibiraryProject\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:02:21.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Book.cs",
+              "RelativeToolTip": "LibiraryProject\\Models\\Book.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:02:16.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LogActionFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Filters\\LogActionFilter.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Filters\\LogActionFilter.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Filters\\LogActionFilter.cs",
+              "RelativeToolTip": "LibiraryProject\\Filters\\LogActionFilter.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:02:02.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CustomExceptionFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Filters\\CustomExceptionFilter.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Filters\\CustomExceptionFilter.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Filters\\CustomExceptionFilter.cs",
+              "RelativeToolTip": "LibiraryProject\\Filters\\CustomExceptionFilter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:01:55.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwCcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:00:09.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:00:04.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAswDgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:59:51.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:59:47.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\BookController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:59:37.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetAllData.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Author\\GetAllData.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Author\\GetAllData.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Author\\GetAllData.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Author\\GetAllData.cshtml",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAKMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T20:52:17.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20250829204728_g.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Migrations\\20250829204728_g.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Migrations\\20250829204728_g.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Migrations\\20250829204728_g.cs",
+              "RelativeToolTip": "LibiraryProject\\Migrations\\20250829204728_g.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:47:29.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\appsettings.json",
+              "RelativeDocumentMoniker": "LibiraryProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\appsettings.json",
+              "RelativeToolTip": "LibiraryProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-29T20:40:33.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:26:18.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Author.cs",
+              "RelativeToolTip": "LibiraryProject\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:08:55.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Admin.cs",
+              "RelativeToolTip": "LibiraryProject\\Models\\Admin.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:08:49.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "NoDigitStartAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Validation\\NoDigitStartAttribute.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Validation\\NoDigitStartAttribute.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Validation\\NoDigitStartAttribute.cs",
+              "RelativeToolTip": "LibiraryProject\\Validation\\NoDigitStartAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:51:14.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LibiraryProject.csproj",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\LibiraryProject.csproj",
+              "RelativeDocumentMoniker": "LibiraryProject\\LibiraryProject.csproj",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\LibiraryProject.csproj",
+              "RelativeToolTip": "LibiraryProject\\LibiraryProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T10:49:52.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\ViewModels\\Account\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\ViewModels\\Account\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\ViewModels\\Account\\RegisterViewModel.cs",
+              "RelativeToolTip": "LibiraryProject\\ViewModels\\Account\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:45:40.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BookCategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\BookCategoryController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\BookCategoryController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\BookCategoryController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\BookCategoryController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:42:05.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\ViewModels\\Account\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\ViewModels\\Account\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\ViewModels\\Account\\LoginViewModel.cs",
+              "RelativeToolTip": "LibiraryProject\\ViewModels\\Account\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:41:49.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T10:41:20.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:36:54.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BookDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\DTOS\\BookDtos.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\DTOS\\BookDtos.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\DTOS\\BookDtos.cs",
+              "RelativeToolTip": "LibiraryProject\\DTOS\\BookDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:32:12.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AuthorDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\DTOS\\AuthorDtos.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\DTOS\\AuthorDtos.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\DTOS\\AuthorDtos.cs",
+              "RelativeToolTip": "LibiraryProject\\DTOS\\AuthorDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:31:51.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BooksApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\APIs\\v1\\BooksApiController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\APIs\\v1\\BooksApiController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\APIs\\v1\\BooksApiController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\APIs\\v1\\BooksApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:28:53.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuthorsApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\APIs\\v1\\AuthorsApiController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\APIs\\v1\\AuthorsApiController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\APIs\\v1\\AuthorsApiController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\APIs\\v1\\AuthorsApiController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswEQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:27:53.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\RoleController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:25:37.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "LibiraryProject\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:13:04.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LibiraryProject\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LibiraryProject\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAK8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T09:01:01.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "dbo.Books.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__ProjectModels/Library1/True/SqlTable/dbo.Books.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__ProjectModels/Library1/True/SqlTable/dbo.Books.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-19T23:40:54.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "LibiraryProject\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Victus\\source\\repos\\BookStore\\LibiraryProject\\Models\\Category.cs",
+              "RelativeToolTip": "LibiraryProject\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T22:39:10.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
